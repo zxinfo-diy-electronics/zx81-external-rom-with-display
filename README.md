@@ -3,7 +3,7 @@ ZX81 External ROM interface with partial display logic. The aim of this interfac
 
 Partial display logic only, as this is what's available at the extension bus.
 
-## Planned for v1.1
+# Planned for v1.1
 Only some small changes are planned for v1.1 - mostly the NMI generator fix. When running the ZX80 ROM the NMI generator is not turned off, which means the initial state of the generator is unpredictible. For this reason running the ZX80 not always turns out to work, a few on/off should make it work. A simple fix is to make sure the NMI generator is turned off, by using a few resistors.
 
 Will change the diode from 1N4148 to BAT85, as recommended for this type of usage.
